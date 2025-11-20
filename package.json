@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "clean": "rm -rf dist",
-    "build": "svelte-package",
+    "build": "svelte-package && tsc --emitDeclarationOnly",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -22,14 +22,14 @@
   ],
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
+      "types": "./dist/types/index.d.ts",
       "svelte": "./dist/index.js",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
     "./AccessibilityProvider.svelte": {
-      "svelte": "./dist/lib/AccessibilityProvider.svelte",
-      "types": "./dist/lib/AccessibilityProvider.d.ts"
+      "types": "./dist/types/AccessibilityProvider.d.ts",
+      "svelte": "./dist/lib/AccessibilityProvider.svelte"
     }
   },
   "author": "Jacek Labudda <j.labudda@dock.codes>",
