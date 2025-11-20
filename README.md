@@ -57,4 +57,4 @@ Demo.svelte
 ### 🤝 Contributing
 Contributions are welcome!
 If you find a bug or want to improve the library, please open an issue or pull request on
-👉 [GitHub](https://github.com/dockcodes/accessibility-widget-react/issues)
+👉 [GitHub](https://github.com/dockcodes/accessibility-widget-svelte/issues)
