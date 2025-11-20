@@ -1,12 +1,14 @@
-import { get } from "svelte/store"
-import { accessibilityStore } from "./accessibilityStore"
+import { get } from "svelte/store";
+import { accessibilityStore } from "./accessibilityStore";
 
 export function useAccessibility() {
-    const store = get(accessibilityStore)
+    const state = get(accessibilityStore);
 
-    if (!store.accessibility) {
-        throw new Error("Accessibility is not initialized. Wrap with <AccessibilityProvider token=\"...\" />.")
+    if (!state.accessibility) {
+        throw new Error(
+            'Accessibility is not initialized. Wrap your app with <AccessibilityProvider token="..." />.'
+        );
     }
 
-    return store
+    return state;
 }

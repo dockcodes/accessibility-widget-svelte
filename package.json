@@ -2,13 +2,15 @@
   "name": "@dockcodes/accessibility-widget-svelte",
   "version": "1.0.0",
   "description": "Svelte wrapper for the Accessibility Widget",
-  "main": "dist/index.js",
-  "module": "dist/index.js",
-  "types": "dist/types/index.d.ts",
   "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "svelte": "./dist/index.js",
   "scripts": {
     "clean": "rm -rf dist",
-    "build": "svelte-package && tsc --emitDeclarationOnly",
+    "build:svelte": "svelte-package",
+    "build:ts": "tsc --emitDeclarationOnly",
+    "build": "npm run clean && npm run build:svelte && npm run build:ts",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -23,13 +25,12 @@
   ],
   "exports": {
     ".": {
-      "types": "./dist/types/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs",
-      "svelte": "./dist/AccessibilityProvider.svelte"
+      "svelte": "./dist/index.js",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
     },
     "./AccessibilityProvider.svelte": {
-      "types": "./dist/types/AccessibilityProvider.d.ts",
+      "types": "./dist/AccessibilityProvider.d.ts",
       "svelte": "./dist/AccessibilityProvider.svelte"
     }
   },
@@ -41,7 +42,8 @@
   },
   "devDependencies": {
     "@sveltejs/package": "^2.5",
-    "svelte-preprocess": "^6.0.3",
+    "svelte-preprocess": "^6.0",
+    "svelte": "next",
     "typescript": "^5.0"
   }
 }

@@ -27,16 +27,13 @@ App.svelte
 Demo.svelte
 ```sveltehtml
 <script lang="ts">
-    import { useAccessibility } from "@dockcodes/accessibility-widget-svelte"
+    import { accessibilityStore } from '@dockcodes/accessibility-widget-svelte';
 
-    const { accessibility, ready } = useAccessibility()
-
-    $: if (ready) {
-        accessibility.onMenuOpen(() => console.log("Menu opened!"))
-    }
+    $: ready = $accessibilityStore.ready;
+    $: accessibility = $accessibilityStore.accessibility;
 </script>
 
-{#if !ready}
+{#if !ready || !accessibility}
     <p>Widget loading…</p>
 {:else}
 <div style="padding:20px">

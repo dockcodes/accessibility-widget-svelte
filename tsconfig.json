@@ -1,18 +1,16 @@
 {
   "compilerOptions": {
-    "declaration": true,
     "emitDeclarationOnly": true,
-    "outDir": "dist/types",
-    "allowJs": true,
-    "checkJs": false,
-    "verbatimModuleSyntax": true,
+    "strict": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": false,
     "target": "ES2020",
     "module": "ESNext",
-    "moduleResolution": "Node",
-    "strict": true,
+    "declaration": true,
+    "outDir": "./dist",
     "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
   },
-  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.svelte"]
+  "include": ["src"]
 }
