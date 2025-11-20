@@ -1,5 +1,5 @@
 import { writable } from "svelte/store";
-import accessibility from "@dockcodes/accessibility-widget";
+import {accessibility} from "@dockcodes/accessibility-widget";
 
 export const accessibilityStore = writable({
     accessibility: null as typeof accessibility | null,
