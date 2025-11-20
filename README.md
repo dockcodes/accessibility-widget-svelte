@@ -47,12 +47,7 @@ Demo.svelte
 </div>
 {/if}
 ```
-You may also subscribe directly:
-```ts
-import { accessibilityStore } from "@dockcodes/accessibility-widget-svelte"
 
-$: ({ accessibility, ready } = $accessibilityStore)
-```
 ### Base package
 👉  [@dockcodes/accessibility-widget](https://www.npmjs.com/package/@dockcodes/accessibility-widget)
 
