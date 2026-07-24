@@ -34,7 +34,7 @@
       "svelte": "./dist/AccessibilityProvider.svelte"
     }
   },
-  "author": "Jacek Labudda <j.labudda@dock.codes>",
+  "author": "Jacek Sultan <j.sultan@dock.codes>",
   "license": "MIT",
   "peerDependencies": {
     "@dockcodes/accessibility-widget": "^1.0",

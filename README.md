@@ -1,6 +1,6 @@
 # @dockcodes/accessibility-widget-svelte
 
-Check our [Accessibility Widget](https://wcag.dock.codes/#wcag-open).
+Check our [Accessibility Widget](https://dockaccess.org/#wcag-open).
 
 ### Installation
 
@@ -52,7 +52,7 @@ Demo.svelte
 👉  [@dockcodes/accessibility-widget](https://www.npmjs.com/package/@dockcodes/accessibility-widget)
 
 ### 🔑 Get Your Free Widget Token
-👉 https://wcag.dock.codes/my-account/tokens/
+👉 https://dockaccess.org/my-account/tokens/
 
 ### 🤝 Contributing
 Contributions are welcome!
